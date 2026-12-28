@@ -83,8 +83,7 @@ A sentiment analysis application that classifies uploaded CSV comments into posi
 
 ## 🔥 Contribution Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Shanupk17&theme=radical&hide_border=true)
----
+![GitHub Streak](https://streak-stats.demolab.com?user=Shanupk17&theme=radical&hide_border=true&timezone=Asia%2FKolkata)
 
 ## 🌱 Current Learning Focus
 
