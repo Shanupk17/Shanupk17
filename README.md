@@ -77,12 +77,6 @@ A sentiment analysis application that classifies uploaded CSV comments into posi
 
 \<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Shanupk17&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=Shanupk17\&show_icons=true\&theme=radical\&hide_border=true)" height="170" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17\&layout=compact\&theme=radical\&hide_border=true)" height="170" alt="Most Used Languages" /> \</p>
 
-## 🔥 Contribution Streak
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Shanupk17&theme=radical&hide_border=true](https://streak-stats.demolab.com?user=Shanupk17\&theme=radical\&hide_border=true)" alt="GitHub Contribution Streak" />
-\</p>
-
 ---
 
 ## 🌱 Current Learning Focus
@@ -95,21 +89,7 @@ A sentiment analysis application that classifies uploaded CSV comments into posi
 
 ---
 
-## 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/santha-p-272057233/](https://www.linkedin.com/in/santha-p-272057233/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="[https://medium.com/@psantha1712](https://medium.com/@psantha1712)">
-&#x20;   \<img src="[https://img.shields.io/badge/Medium-Read%20My%20Articles-black?style=for-the-badge&logo=medium](https://img.shields.io/badge/Medium-Read%20My%20Articles-black?style=for-the-badge\&logo=medium)" alt="Medium" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Shanupk17](https://github.com/Shanupk17)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />
-&#x20; \</a>
-\</p>
-
----
 
 \<p align="center">
 &#x20; \<i>Learning continuously. Building consistently. Growing every day.\</i>
