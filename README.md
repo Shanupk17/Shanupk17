@@ -75,16 +75,15 @@ A sentiment analysis application that classifies uploaded CSV comments into posi
 
 ## 📊 GitHub Overview
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Shanupk17&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=Shanupk17\&show_icons=true\&theme=radical\&hide_border=true)" height="170" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17\&layout=compact\&theme=radical\&hide_border=true)" height="170" alt="Most Used Languages" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shanupk17&show_icons=true&theme=radical&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17&layout=compact&theme=radical&hide_border=true)
 
 ---
 
 ## 🔥 Contribution Streak
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Shanupk17&theme=radical&hide_border=true](https://streak-stats.demolab.com?user=Shanupk17\&theme=radical\&hide_border=true)" alt="GitHub Contribution Streak" />
-\</p>
-
+![GitHub Streak](https://streak-stats.demolab.com?user=Shanupk17&theme=radical&hide_border=true)
 ---
 
 ## 🌱 Current Learning Focus
@@ -99,10 +98,12 @@ A sentiment analysis application that classifies uploaded CSV comments into posi
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/santha-p-272057233/](https://www.linkedin.com/in/santha-p-272057233/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://medium.com/@psantha1712](https://medium.com/@psantha1712)">     \<img src="[https://img.shields.io/badge/Medium-Read%20My%20Articles-black?style=for-the-badge&logo=medium](https://img.shields.io/badge/Medium-Read%20My%20Articles-black?style=for-the-badge\&logo=medium)" alt="Medium" />   \</a>   \<a href="[https://github.com/Shanupk17](https://github.com/Shanupk17)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/santha-p-272057233/)
+
+[![Medium](https://img.shields.io/badge/Medium-Read_My_Articles-black?style=for-the-badge&logo=medium)](https://medium.com/@psantha1712)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Shanupk17)
 
 ---
 
-\<p align="center">
-&#x20; \<i>Learning continuously. Building consistently. Growing every day.\</i>
-\</p>
+*Learning continuously. Building consistently. Growing every day.*
