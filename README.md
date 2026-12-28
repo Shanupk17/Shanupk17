@@ -2,7 +2,7 @@
 
 ### Software Developer | AI/ML & Generative AI Enthusiast | Cloud Learner
 
-B.Tech Information Technology graduate (2025) interested in developing practical software applications, building intelligent solutions, and exploring emerging technologies.
+B.Tech Information Technology graduate (2025), interested in developing practical software applications, building intelligent solutions, and exploring emerging technologies.
 
 - 💻 Interested in software development and full-stack engineering.
 - 🤖 Exploring Machine Learning, Generative AI, and LLM-powered applications.
@@ -31,7 +31,7 @@ B.Tech Information Technology graduate (2025) interested in developing practical
 
 ## 🚀 Featured Projects
 
-### 1. 🤖 GenAI Chatbot
+### 🤖 1. GenAI Chatbot
 
 [View Repository](https://github.com/Shanupk17/GenAI-Chatbot)
 
@@ -39,7 +39,7 @@ A Streamlit-based chatbot powered by the Google Gemini API, featuring model avai
 
 **Tech Stack:** Python, Streamlit, Gemini API
 
-### 2. 🩺 Diabetes-Induced Heart Attack Prediction
+### 🩺 2. Diabetes-Induced Heart Attack Prediction
 
 [View Repository](https://github.com/Shanupk17/Diabetes-Induced-Heart-Attack-Prediction-Using-Machine-Learning-for-Adults-)
 
@@ -47,7 +47,7 @@ A machine learning project focused on predictive analytics, model comparison, an
 
 **Tech Stack:** Python, Scikit-learn, XGBoost, LightGBM, CatBoost, SHAP
 
-### 3. 🏛️ GatherHall – Event Hall Booking System
+### 🏛️ 3. GatherHall – Event Hall Booking System
 
 [View Repository](https://github.com/Shanupk17/event-hall-booking-system)
 
@@ -55,7 +55,7 @@ A full-stack event hall booking application featuring date and time-slot availab
 
 **Tech Stack:** Svelte, JavaScript, Node.js, Express.js, MongoDB
 
-### 4. 📊 Superstore Sales Dashboard
+### 📊 4. Superstore Sales Dashboard
 
 [View Repository](https://github.com/Shanupk17/powerbi-superstore-dashboard)
 
@@ -63,7 +63,7 @@ An interactive business intelligence dashboard for analysing sales, profit, prod
 
 **Tech Stack:** Power BI, DAX, Data Visualization
 
-### 5. 💬 Comments Analysis
+### 💬 5. Comments Analysis
 
 [View Repository](https://github.com/Shanupk17/Comments-Analysis-)
 
@@ -75,10 +75,9 @@ A sentiment analysis application that classifies uploaded CSV comments into posi
 
 ## 📊 GitHub Overview
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Shanupk17&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=Shanupk17\&show_icons=true\&theme=radical\&hide_border=true)" height="170" alt="GitHub Statistics" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17\&layout=compact\&theme=radical\&hide_border=true)" height="170" alt="Most Used Languages" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Shanupk17&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=Shanupk17\&show_icons=true\&theme=radical\&hide_border=true)" height="170" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17\&layout=compact\&theme=radical\&hide_border=true)" height="170" alt="Most Used Languages" /> \</p>
+
+---
 
 ## 🔥 Contribution Streak
 
