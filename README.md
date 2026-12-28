@@ -76,6 +76,16 @@ A sentiment-analysis application that classifies uploaded CSV comments as positi
 
 ---
 
+## 📅 Recent Contributions
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/409ba5/Shanupk17" alt="Santha's GitHub contribution calendar" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shanupk17&theme=react-dark&hide_border=true&area=true" alt="Recent GitHub contribution activity" />
+</p>
+
 ## 🌍 Let's Connect
 
 - 💼 [LinkedIn – Santha P](https://www.linkedin.com/in/santha-p-272057233/)
