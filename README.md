@@ -31,7 +31,7 @@ B.Tech Information Technology graduate (2025) interested in developing practical
 
 ## 🚀 Featured Projects
 
-### 1. GenAI Chatbot
+### 1. 🤖 GenAI Chatbot
 
 [View Repository](https://github.com/Shanupk17/GenAI-Chatbot)
 
@@ -39,7 +39,7 @@ A Streamlit-based chatbot powered by the Google Gemini API, featuring model avai
 
 **Tech Stack:** Python, Streamlit, Gemini API
 
-### 2. Diabetes-Induced Heart Attack Prediction
+### 2. 🩺 Diabetes-Induced Heart Attack Prediction
 
 [View Repository](https://github.com/Shanupk17/Diabetes-Induced-Heart-Attack-Prediction-Using-Machine-Learning-for-Adults-)
 
@@ -47,7 +47,7 @@ A machine learning project focused on predictive analytics, model comparison, an
 
 **Tech Stack:** Python, Scikit-learn, XGBoost, LightGBM, CatBoost, SHAP
 
-### 3. GatherHall – Event Hall Booking System
+### 3. 🏛️ GatherHall – Event Hall Booking System
 
 [View Repository](https://github.com/Shanupk17/event-hall-booking-system)
 
@@ -55,7 +55,7 @@ A full-stack event hall booking application featuring date and time-slot availab
 
 **Tech Stack:** Svelte, JavaScript, Node.js, Express.js, MongoDB
 
-### 4. Superstore Sales Dashboard
+### 4. 📊 Superstore Sales Dashboard
 
 [View Repository](https://github.com/Shanupk17/powerbi-superstore-dashboard)
 
@@ -63,7 +63,7 @@ An interactive business intelligence dashboard for analysing sales, profit, prod
 
 **Tech Stack:** Power BI, DAX, Data Visualization
 
-### 5. Comments Analysis
+### 5. 💬 Comments Analysis
 
 [View Repository](https://github.com/Shanupk17/Comments-Analysis-)
 
@@ -75,7 +75,16 @@ A sentiment analysis application that classifies uploaded CSV comments into posi
 
 ## 📊 GitHub Overview
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Shanupk17&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=Shanupk17\&show_icons=true\&theme=radical\&hide_border=true)" height="170" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17\&layout=compact\&theme=radical\&hide_border=true)" height="170" alt="Most Used Languages" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Shanupk17&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=Shanupk17\&show_icons=true\&theme=radical\&hide_border=true)" height="170" alt="GitHub Statistics" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Shanupk17\&layout=compact\&theme=radical\&hide_border=true)" height="170" alt="Most Used Languages" />
+\</p>
+
+## 🔥 Contribution Streak
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Shanupk17&theme=radical&hide_border=true](https://streak-stats.demolab.com?user=Shanupk17\&theme=radical\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
 
 ---
 
@@ -89,7 +98,11 @@ A sentiment analysis application that classifies uploaded CSV comments into posi
 
 ---
 
+## 🤝 Connect With Me
 
+\<p align="left">   \<a href="[https://www.linkedin.com/in/santha-p-272057233/](https://www.linkedin.com/in/santha-p-272057233/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://medium.com/@psantha1712](https://medium.com/@psantha1712)">     \<img src="[https://img.shields.io/badge/Medium-Read%20My%20Articles-black?style=for-the-badge&logo=medium](https://img.shields.io/badge/Medium-Read%20My%20Articles-black?style=for-the-badge\&logo=medium)" alt="Medium" />   \</a>   \<a href="[https://github.com/Shanupk17](https://github.com/Shanupk17)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a> \</p>
+
+---
 
 \<p align="center">
 &#x20; \<i>Learning continuously. Building consistently. Growing every day.\</i>
